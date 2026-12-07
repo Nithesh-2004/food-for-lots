@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nav_background">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottom_navigation"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph" />
+
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_bottom_navigation"
+        android:elevation="12dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <LinearLayout android:id="@+id/nav_item_home" style="@style/BottomNavItem" android:contentDescription="Home">
+            <FrameLayout android:id="@+id/nav_icon_container_home" style="@style/BottomNavIconContainer">
+                <ImageView android:id="@+id/nav_icon_home" style="@style/BottomNavIcon" android:layout_gravity="center" android:src="@drawable/ic_nav_home_outline" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_label_home" style="@style/BottomNavLabel" android:text="Home" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_item_search" style="@style/BottomNavItem" android:contentDescription="Search">
+            <FrameLayout android:id="@+id/nav_icon_container_search" style="@style/BottomNavIconContainer">
+                <ImageView android:id="@+id/nav_icon_search" style="@style/BottomNavIcon" android:layout_gravity="center" android:src="@drawable/ic_nav_search_outline" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_label_search" style="@style/BottomNavLabel" android:text="Search" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_item_restaurants" style="@style/BottomNavItem" android:contentDescription="Restaurants">
+            <FrameLayout android:id="@+id/nav_icon_container_restaurants" style="@style/BottomNavIconContainer">
+                <ImageView android:id="@+id/nav_icon_restaurants" style="@style/BottomNavIcon" android:layout_gravity="center" android:src="@drawable/ic_nav_restaurant_outline" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_label_restaurants" style="@style/BottomNavLabel" android:text="Restaurants" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_item_cart" style="@style/BottomNavItem" android:contentDescription="Cart">
+            <FrameLayout android:id="@+id/nav_icon_container_cart" style="@style/BottomNavIconContainer">
+                <ImageView android:id="@+id/nav_icon_cart" style="@style/BottomNavIcon" android:layout_gravity="center" android:src="@drawable/ic_nav_cart_outline" />
+                <TextView android:id="@+id/tv_cart_badge" android:layout_width="16dp" android:layout_height="16dp" android:layout_gravity="end|top" android:background="@drawable/bg_cart_badge" android:gravity="center" android:textColor="@color/white" android:textSize="9sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_label_cart" style="@style/BottomNavLabel" android:text="Cart" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_item_orders" style="@style/BottomNavItem" android:contentDescription="Orders">
+            <FrameLayout android:id="@+id/nav_icon_container_orders" style="@style/BottomNavIconContainer">
+                <ImageView android:id="@+id/nav_icon_orders" style="@style/BottomNavIcon" android:layout_gravity="center" android:src="@drawable/ic_nav_orders_outline" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_label_orders" style="@style/BottomNavLabel" android:text="Orders" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_item_favorites" style="@style/BottomNavItem" android:contentDescription="Favorites">
+            <FrameLayout android:id="@+id/nav_icon_container_favorites" style="@style/BottomNavIconContainer">
+                <ImageView android:id="@+id/nav_icon_favorites" style="@style/BottomNavIcon" android:layout_gravity="center" android:src="@drawable/ic_nav_favorite_outline" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_label_favorites" style="@style/BottomNavLabel" android:text="Favorites" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_item_profile" style="@style/BottomNavItem" android:contentDescription="Profile">
+            <FrameLayout android:id="@+id/nav_icon_container_profile" style="@style/BottomNavIconContainer">
+                <ImageView android:id="@+id/nav_icon_profile" style="@style/BottomNavIcon" android:layout_gravity="center" android:src="@drawable/ic_nav_profile_outline" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_label_profile" style="@style/BottomNavLabel" android:text="Profile" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

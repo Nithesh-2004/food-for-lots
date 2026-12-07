@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_purple">#8E2DE2</color>
+    <color name="primary_orange">#FF6A00</color>
+
+    <color name="bg_pastel_pink">#FFF0F5</color>
+    <color name="bg_cream">#FAFAFA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="nav_background">#FFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+
+    <color name="accent_pink">#FF80AB</color>
+    <color name="accent_gold">#FFD700</color>
+
+    <color name="divider_color">#EEEEEE</color>
+    <color name="login_icon">#8A8A8A</color>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_login"
+        android:name="com.example.foodforlots.ui.auth.LoginFragment"
+        android:label="Login" />
+
+    <fragment
+        android:id="@+id/nav_register"
+        android:name="com.example.foodforlots.ui.auth.RegisterFragment"
+        android:label="Register" />
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.foodforlots.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/nav_food_catalogue"
+        android:name="com.example.foodforlots.ui.catalogue.FoodCatalogueFragment"
+        android:label="Food Catalogue" />
+
+    <fragment
+        android:id="@+id/nav_restaurant_list"
+        android:name="com.example.foodforlots.ui.restaurant.RestaurantListFragment"
+        android:label="Restaurants" />
+
+    <fragment
+        android:id="@+id/nav_restaurant_menu"
+        android:name="com.example.foodforlots.ui.restaurant.RestaurantMenuFragment"
+        android:label="Restaurant Menu" />
+
+    <fragment
+        android:id="@+id/nav_search"
+        android:name="com.example.foodforlots.ui.search.SearchFragment"
+        android:label="Search" />
+
+    <fragment
+        android:id="@+id/nav_cart"
+        android:name="com.example.foodforlots.ui.cart.CartFragment"
+        android:label="Cart" />
+
+    <fragment
+        android:id="@+id/nav_checkout"
+        android:name="com.example.foodforlots.ui.cart.CheckoutFragment"
+        android:label="Checkout" />
+
+    <fragment
+        android:id="@+id/nav_address_list"
+        android:name="com.example.foodforlots.ui.address.AddressListFragment"
+        android:label="Addresses" />
+
+    <fragment
+        android:id="@+id/nav_add_edit_address"
+        android:name="com.example.foodforlots.ui.address.AddEditAddressFragment"
+        android:label="Add Address" />
+
+    <fragment
+        android:id="@+id/nav_order_history"
+        android:name="com.example.foodforlots.ui.orders.OrderHistoryFragment"
+        android:label="Order History" />
+
+    <fragment
+        android:id="@+id/nav_order_detail"
+        android:name="com.example.foodforlots.ui.orders.OrderDetailFragment"
+        android:label="Order Detail" />
+
+    <fragment
+        android:id="@+id/nav_favorites"
+        android:name="com.example.foodforlots.ui.favorites.FavoritesFragment"
+        android:label="Favorites" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.foodforlots.ui.settings.ProfileSettingsFragment"
+        android:label="Settings" />
+
+</navigation>

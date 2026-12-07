@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_app_gradient" android:fillViewport="true">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" app:cardBackgroundColor="@color/card_bg" app:cardCornerRadius="30dp" app:cardElevation="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="58dp">
+                <ImageView android:id="@+id/iv_back" android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_profile_icon" android:clickable="true" android:contentDescription="Back" android:focusable="true" android:padding="11dp" android:src="@drawable/ic_arrow_back" app:tint="@color/text_primary" />
+                <com.google.android.material.imageview.ShapeableImageView android:id="@+id/iv_profile_photo" android:layout_width="54dp" android:layout_height="54dp" android:layout_alignParentEnd="true" android:background="@drawable/bg_profile_icon" android:clickable="true" android:contentDescription="Change profile photo" android:focusable="true" android:padding="13dp" android:scaleType="centerCrop" android:src="@drawable/ic_profile" app:shapeAppearanceOverlay="@style/FoodForLotsCircleImage" app:tint="@color/primary_purple" />
+            </RelativeLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Settings" android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Customize your experience" android:textColor="@color/text_secondary" android:textSize="12sp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:background="@drawable/bg_profile_section" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Theme / Background" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Change the app background theme" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/btn_theme_light" android:layout_width="62dp" android:layout_height="34dp" android:background="@drawable/bg_theme_unselected" android:clickable="true" android:focusable="true" android:gravity="center" android:text="White" android:textColor="@color/primary_purple" android:textSize="12sp" android:textStyle="bold" />
+                <TextView android:id="@+id/btn_theme_dark" android:layout_width="62dp" android:layout_height="34dp" android:background="@drawable/bg_theme_selected" android:clickable="true" android:focusable="true" android:gravity="center" android:text="Black" android:textColor="@color/primary_purple" android:textSize="12sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_profile_section" android:orientation="vertical" android:padding="14dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Background color" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Choose an app background gradient" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="64dp" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+                    <View android:id="@+id/style_default" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginEnd="8dp" android:layout_weight="1" android:background="@drawable/bg_style_purple" />
+                    <View android:id="@+id/style_pink" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginEnd="8dp" android:layout_weight="1" android:background="@drawable/bg_style_pink" />
+                    <View android:id="@+id/style_orange" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginEnd="8dp" android:layout_weight="1" android:background="@drawable/bg_style_orange" />
+                    <View android:id="@+id/style_green" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_style_green" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_profile_section" android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="History Records" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Number of records to display in history" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                <SeekBar android:id="@+id/seek_history_limit" android:layout_width="match_parent" android:layout_height="34dp" android:layout_marginTop="2dp" android:max="20" android:progress="0" android:progressTint="@color/primary_purple" android:thumbTint="@color/primary_purple" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                    <TextView android:id="@+id/tv_history_limit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:textColor="@color/primary_purple" android:textSize="10sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="30" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                </RelativeLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_profile_section" android:orientation="vertical" android:paddingVertical="4dp">
+                <LinearLayout android:id="@+id/tv_manage_addresses" style="@style/ProfileSettingRow"><ImageView style="@style/ProfileSettingIcon" android:src="@drawable/ic_location_pin" /><LinearLayout style="@style/ProfileSettingCopy"><TextView style="@style/ProfileSettingTitle" android:text="Manage Addresses" /><TextView style="@style/ProfileSettingSubtitle" android:text="Add, edit or remove your addresses" /></LinearLayout><ImageView style="@style/ProfileSettingChevron" android:src="@drawable/ic_chevron_right" /></LinearLayout>
+                <View style="@style/ProfileDivider" />
+                <LinearLayout android:id="@+id/tv_clear_order_history" style="@style/ProfileSettingRow"><ImageView style="@style/ProfileSettingIcon" android:src="@drawable/ic_trash" /><LinearLayout style="@style/ProfileSettingCopy"><TextView style="@style/ProfileSettingTitle" android:text="Clear History" /><TextView style="@style/ProfileSettingSubtitle" android:text="Remove all history records" /></LinearLayout><ImageView style="@style/ProfileSettingChevron" android:src="@drawable/ic_chevron_right" /></LinearLayout>
+                <View style="@style/ProfileDivider" />
+                <LinearLayout android:id="@+id/btn_logout" style="@style/ProfileSettingRow"><ImageView style="@style/ProfileSettingIcon" android:src="@drawable/ic_logout" /><LinearLayout style="@style/ProfileSettingCopy"><TextView style="@style/ProfileSettingTitle" android:text="Logout" /><TextView style="@style/ProfileSettingSubtitle" android:text="Logout from your account" /></LinearLayout><ImageView style="@style/ProfileSettingChevron" android:src="@drawable/ic_chevron_right" /></LinearLayout>
+                <View style="@style/ProfileDivider" />
+                <LinearLayout android:id="@+id/btn_exit_app" style="@style/ProfileSettingRow"><ImageView style="@style/ProfileSettingIcon" android:src="@drawable/ic_power" /><LinearLayout style="@style/ProfileSettingCopy"><TextView style="@style/ProfileSettingTitle" android:text="Exit Application" /><TextView style="@style/ProfileSettingSubtitle" android:text="Close the application" /></LinearLayout><ImageView style="@style/ProfileSettingChevron" android:src="@drawable/ic_chevron_right" /></LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</ScrollView>
